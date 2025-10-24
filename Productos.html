@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nombre del Restaurante o Documento</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+
+    <header class="header">
+        <img class="bg" src="bg.png" alt="Fondo decorativo">
+        
+        <div class="menu container">
+            <a href="#" class="logo">Logo</a>
+            <input type="checkbox" id="menu">
+            
+            <label for="menu">
+                <img src="menu.png" class="menu-icono" alt="Icono de menú">
+            </label>
+            
+            <nav class="navbar">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="Servicios.html">Servicios</a></li> 
+                    <li><a href="Productos.html">Productos</a></li>
+                    <li><a href="Contacto.html">Contacto</a></li> </ul>
+            </nav>
+            
+            <div>
+                <ul>
+                    <li class="submenu">
+                        <img src="car.svg" id="img-carrito" alt="Icono de carrito de compras">
+                        <div id="carrito">
+                            <table id="lista-carrito">
+                                <thead>
+                                    <tr>
+                                        <th>Imagen</th>
+                                        <th>Nombre</th>
+                                        <th>Precio</th>
+                                        <th>Acción</th> 
+                                    </tr>
+                                </thead>
+                                <tbody></tbody>
+                            </table>
+                            <a href="#" id="vaciar-carrito" class="btn-3">Vaciar</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="header-content container">
+            <div class="header-txt">
+                <h1> <span>Disfruta</span> de nuestros platillos</h1>
+                <div id="texto-bienvenida-contenedor">
+                    <p id="texto-bienvenida">
+                        🍽️ Nuestra comida: sabor que conquista
+
+En D'Gustar, cada plato está pensado para hacerte disfrutar a lo grande. Usamos ingredientes frescos, recetas irresistibles y ese toque casero que transforma lo rápido en memorable. Desde hamburguesas jugosas hasta snacks crujientes y salsas únicas, nuestra comida no solo se sirve… se celebra.
+
+Ven con hambre, sal con ganas de volver. Porque en D'Gustar, el gusto no tiene límites.
+                    </p>
+                </div>
+                <a href="#" class="btn-1" id="btn-informacion-toggle">Información</a>
+            </div>
+            
+            <div class="header-img">
+                <img src="pl-1.png" alt="Platillo principal de ejemplo">
+            </div>
+        </div>
+    </header>
+
+    <section class="products container"> 
+        <h2>Desayunos</h2>        
+        
+        <div class="box-container" id="lista-1">
+            
+            <div class="box">
+                <img src="p1.png" alt="">
+                <div class="product-txt">
+                    <h3>Pastelitos</h3>
+                    <p>Calidad premium</p>
+                    <p class="precio">$1</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="1">Agregar al carrito</a>
+                </div>
+            </div>
+            
+            <div class="box">
+                <img src="p2.png" alt="">
+                <div class="product-txt">
+                    <h3>Tequeños</h3>
+                    <p>Calidad premium</p>
+                    <p class="precio">$1</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="2">Agregar al carrito</a>
+                </div>
+            </div>
+            
+            <div class="box">
+                <img src="p3.png" alt="">
+                <div class="product-txt">
+                    <h3>Sandwich</h3>
+                    <p>Calidad premium</p>
+                    <p class="precio">$2$</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="3">Agregar al carrito</a>
+                </div>
+            </div>
+            
+            <div class="box">
+                <img src="p4.png" alt="">
+                <div class="product-txt">
+                    <h3>Empanadas</h3>
+                    <p>Calidad premium</p>
+                    <p class="precio">$1</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="4">Agregar al carrito</a>
+                </div>
+            </div>
+                
+            <div class="box more-desayunos" style="display: none;"> 
+                <img src="p5.png" alt="">
+                <div class="product-txt">
+                    <h3>Cachapas</h3>
+                    <p>Calidad premium</p>
+                    <p class="precio">$3</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="5">Agregar al carrito</a>
+                </div>
+            </div>
+                
+            <div class="box more-desayunos" style="display: none;"> 
+                <img src="p6.png" alt="">
+                <div class="product-txt">
+                    <h3>Mandocas</h3>
+                    <p>Calidad premium</p>
+                    <p class="precio">$1</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="6">Agregar al carrito</a>
+                </div>
+            </div>
+            
+        </div>
+
+        <div class="btn-2" id="load-more-desayunos">Cargar Mas</div>
+    </section>
+    
+    <section class="info">
+        <img class="bg-2" src="bg-2.png" alt="Fondo decorativo secundario">
+        <div class="info-content container">
+
+            <div class="info-img">
+                
+            </div>
+
+            <div class="info-txt">
+
+                <main class="products container">
+                    
+                    <h2>Almuerzos</h2>
+                    
+                    <div class="box-container" id="lista-2"> 
+                        
+                        <div class="box">
+                            <img src="pla1.png" alt="">
+                            <div class="product-txt">
+                                <h3>Arroz Chino</h3>
+                                <p>Calidad premium</p>
+                                <p class="precio">$7</p>
+                                <a href="#" class="agregar-carrito btn-3" data-id="7">Agregar al carrito</a>
+                            </div>
+                        </div>
+                        
+                        <div class="box">
+                            <img src="pla2.png" alt="">
+                            <div class="product-txt">
+                                <h3>Macarronada</h3>
+                                <p>Calidad premium</p>
+                                <p class="precio">$10</p>
+                                <a href="#" class="agregar-carrito btn-3" data-id="8">Agregar al carrito</a>
+                            </div>
+                        </div>
+                        
+                        <div class="box">
+                            <img src="pla3.png" alt="">
+                            <div class="product-txt">
+                                <h3>Pasticho</h3>
+                                <p>Calidad premium</p>
+                                <p class="precio">$7.50</p>
+                                <a href="#" class="agregar-carrito btn-3" data-id="9">Agregar al carrito</a>
+                            </div>
+                        </div>
+                        
+                        <div class="box">
+                            <img src="pla4.png" alt="">
+                            <div class="product-txt">
+                                <h3>Sancocho</h3>
+                                <p>Calidad premium</p>
+                                <p class="precio">$5</p>
+                                <a href="#" class="agregar-carrito btn-3" data-id="10">Agregar al carrito</a>
+                            </div>
+                        </div>
+                        
+                        <div class="box more-almuerzos" style="display: none;">
+                            <img src="pla5.png" alt="">
+                            <div class="product-txt">
+                                <h3>Pescado frito</h3>
+                                <p>Calidad premium</p>
+                            <p class="precio">$12$</p>
+                                <a href="#" class="agregar-carrito btn-3" data-id="11">Agregar al carrito</a>
+                            </div>
+                        </div>
+                        
+                        <div class="box more-almuerzos" style="display: none;">
+                            <img src="pla6.png" alt="">
+                            <div class="product-txt">
+                                <h3>Parrila</h3>
+                                <p>Calidad premium</p>
+                                <p class="precio">$7</p>
+                            <a href="#" class="agregar-carrito btn-3" data-id="12">Agregar al carrito</a>
+                            </div>
+                        </div>
+                        
+                        <div class="box more-almuerzos" style="display: none;">
+                            <img src="pla7.png" alt="">
+                            <div class="product-txt">
+                                <h3>Camarones al ajillo</h3>
+                                <p>Calidad premium</p>
+                                <p class="precio">$9</p>
+                                <a href="#" class="agregar-carrito btn-3" data-id="13">Agregar al carrito</a>
+                            </div>
+                        </div>
+                        
+                        <div class="box more-almuerzos" style="display: none;">
+                            <img src="pla8.png" alt="">
+                            <div class="product-txt">
+                                <h3>Elisyum</h3>
+                                <p>Calidad premium</p>
+                                <p class="precio">$8</p>
+                                <a href="#" class="agregar-carrito btn-3" data-id="14">Agregar al carrito</a>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="btn-2" id="load-more">Cargar Mas</div>
+                    
+                </main>
+
+
+                <section class="app container">
+                    
+                    <div class="app-txt">
+                        
+                    <h2>Descarga nuestra app</h2>
+                        <p>
+                            disponible próximamente
+                        </p>
+                        <div class="descarga">
+                            <img src="store1.png" alt="">
+                            <img src="store2.png" alt="">
+                        </div>
+                    </div>
+                    
+                    <div class="app-img">
+                        <img src="app.png" alt="">
+                    </div>
+                </section>
+                
+            </div>
+        </div>        
+    </section>
+        
+</footeer>
+
+<script src="script3.js"></script>
+
+</body>
+
+</html>
